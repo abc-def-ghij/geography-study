@@ -1,0 +1,6 @@
+# Repository instructions
+- Read SPEC.md before any task. Follow the requirements, especially the mandatory map on all country/capital questions and source verification.
+- Keep the app static, Japanese, mobile-first, without ads, accounts, runtime APIs, tracking, or framework dependencies. Publishable files live in docs/; use relative URLs.
+- Never fabricate geography, statistics, rankings, citations, or test results. If external access fails, document the failed URL/error and leave missing data explicitly unavailable. No production dummy data. Verify redistribution permissions and retain attribution.
+- Keep stable IDs, version data/cache independently of review history, and do not delete user study history during upgrades. Do not commit secrets, personal files, or user progress.
+- For each task, make the requested scoped changes, run relevant tests and validation, report coverage and limitations honestly, and summarize the diff. Do not claim iPhone hardware testing unless it was actually performed. Avoid unrelated changes.
