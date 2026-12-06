@@ -1,0 +1,70 @@
+:root{color-scheme:light;--paper:#f5f7fb;--ink:#172735;--muted:#4f6172;--line:#cbd6e1;--accent:#115b78;--highlight:#ffbf69;--white:#fff;font:16px/1.55 system-ui,-apple-system,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}
+button,input,select{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:.55rem;background:var(--white);padding:.5rem .7rem;max-width:100%}
+input[type=checkbox]{min-height:auto;accent-color:var(--accent)}
+button,select{cursor:pointer}
+button:hover,a:hover{filter:brightness(.93)}
+:focus-visible{outline:3px solid #bc660a;outline-offset:2px}
+a{color:var(--accent)}
+button.primary{background:var(--accent);border-color:var(--accent);color:white;font-weight:650}
+button.quiet{background:transparent}
+header.site-header{background:white;border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.header-inner,main{max-width:60rem;margin:auto;padding:.65rem clamp(.85rem,4vw,1.65rem)}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:1.15rem;font-weight:750;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--accent)}
+main{padding-bottom:calc(6rem + env(safe-area-inset-bottom))}
+h1,h2,h3{line-height:1.3}
+h1{margin:.8rem 0;font-size:clamp(1.5rem,5vw,2rem)}
+h2{font-size:1.2rem}
+h3{font-size:1.05rem}
+p,dl,ul,ol{margin:.55rem 0}
+small,.muted{color:var(--muted)}
+.status{font-size:.85rem;color:var(--muted);margin:0}
+.status[data-ready=true]{color:#136245}
+.warning{color:#8c3f04}
+.panel{padding:clamp(.7rem,3vw,1.1rem);margin:.9rem 0;background:var(--white);border:1px solid var(--line);border-radius:.85rem;min-width:0}
+.panel>:first-child{margin-top:0}
+.controls,.answers{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin:.55rem 0}
+.field{display:grid;gap:.2rem;font-size:.9rem;font-weight:650;min-width:0}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.65rem}
+.full{width:100%}
+#tabs{position:fixed;z-index:2;bottom:0;left:0;right:0;display:flex;justify-content:center;background:white;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+#tabs a{display:grid;justify-items:center;align-content:center;flex:1;max-width:14rem;min-height:60px;text-decoration:none;color:var(--muted);font-size:.85rem}
+#tabs a span{font-size:1.25rem;line-height:1}
+#tabs a[aria-current]{background:#e4f1f6;color:#0b4c65;font-weight:750}
+.map-shell{position:relative;border:1px solid #aec5d5;border-radius:.65rem;overflow:hidden;background:#dfedf5}
+.map-shell svg{display:block;width:100%;height:auto;aspect-ratio:2;touch-action:none;user-select:none}
+.map-shell .inset{position:absolute;right:.3rem;bottom:.3rem;width:28%;border:1px solid #6e8ca1;background:#dfedf5;pointer-events:none}
+.map-shell path,.map-shell circle{stroke:#526d79;stroke-width:.65;vector-effect:non-scaling-stroke}
+.map-shell path{fill:#f9faf0;fill-rule:evenodd}
+.map-shell circle{fill:#557887}
+.map-shell .chosen{fill:var(--highlight);stroke:#843e00;stroke-width:1.5}
+.map-shell .clickable{cursor:pointer}
+.map-shell .clickable:hover,.map-shell .clickable:focus{fill:#f2cf95}
+.map-tools button{min-width:44px}
+.results{display:grid;gap:.35rem;max-height:16rem;overflow:auto}
+.results button{text-align:left}
+dt{font-weight:700;margin-top:.5rem}
+dd{margin:0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.38rem .3rem;border-bottom:1px solid var(--line)}
+.numeric{text-align:right}
+td a{display:inline-flex;align-items:center;min-height:44px}
+summary{min-height:44px;cursor:pointer;align-content:center}
+dialog{width:min(28rem,calc(100% - 1.5rem));max-height:85vh;border:1px solid var(--line);border-radius:.85rem;padding:1rem;color:var(--ink)}
+dialog::backdrop{background:#17273580}
+dialog>button,dialog>label{display:block;margin:.65rem 0}
+dialog form{float:right}
+.answers>*{flex:1 1 8rem}
+.feedback{border-inline-start:4px solid var(--accent);padding-inline-start:.7rem;margin:.7rem 0}
+.order{padding-left:1.6rem}
+.order li{padding:.25rem 0}
+.order button{margin-inline-start:.35rem}
+/* Intrinsic widths of native selects and large GDP values must not widen the mobile viewport. */
+.filters input,.filters select{width:100%;min-width:0}
+table{table-layout:fixed}
+table th:first-child{width:3.2rem}
+th,td{overflow-wrap:anywhere}
